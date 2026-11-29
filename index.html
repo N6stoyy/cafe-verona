@@ -1,0 +1,470 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Café Verona — атмосфера настоящей Италии, авторская кухня и ароматный кофе. Демонстрационный проект.">
+    <meta name="theme-color" content="#211711">
+    <title>Café Verona — Итальянское кафе</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="demo-notice">
+        ДЕМОНСТРАЦИОННЫЙ ПРОЕКТ · Вся информация вымышлена
+    </div>
+
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">✦</span>
+                <span>Café <strong>Verona</strong></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Открыть меню" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="navigation" id="navigation">
+                <a href="#home">Главная</a>
+                <a href="#menu">Меню</a>
+                <a href="#about">О кафе</a>
+                <a href="#gallery">Галерея</a>
+                <a href="#contacts">Контакты</a>
+                <a href="#contacts" class="nav-button">Забронировать столик</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ГЛАВНЫЙ ЭКРАН -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <div class="hero-label">
+                    <span></span> ИТАЛЬЯНСКАЯ КУЛЬТУРА В КАЖДОЙ ДЕТАЛИ
+                </div>
+
+                <h1>Вкус настоящей<br><span>Италии</span></h1>
+
+                <p>
+                    Место, где время замедляется, кофе становится искусством,
+                    а каждый ужин превращается в маленькое путешествие
+                    по солнечной Италии.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#menu" class="btn btn-gold">Посмотреть меню <span>→</span></a>
+                    <a href="#about" class="btn btn-outline">Наша история</a>
+                </div>
+
+                <div class="hero-bottom">
+                    <div class="hero-stat">
+                        <strong>15+</strong>
+                        <span>Авторских блюд</span>
+                    </div>
+                    <div class="hero-stat">
+                        <strong>100%</strong>
+                        <span>Итальянское вдохновение</span>
+                    </div>
+                    <div class="hero-scroll">
+                        <span>ЛИСТАЙТЕ ВНИЗ</span>
+                        <span class="scroll-line"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПОПУЛЯРНЫЕ БЛЮДА -->
+        <section class="section popular-section" id="popular">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">ВЫБОР НАШИХ ГОСТЕЙ</span>
+                        <h2>Особенные <span>вкусы</span></h2>
+                    </div>
+                    <a href="#menu" class="text-link">Всё меню <span>→</span></a>
+                </div>
+
+                <div class="popular-grid">
+                    <article class="food-card">
+                        <div class="food-image image-pasta">
+                            <span class="food-tag">ХИТ ПРОДАЖ</span>
+                        </div>
+                        <div class="food-info">
+                            <div class="food-title">
+                                <h3>Паста Карбонара</h3>
+                                <span>790 ₽</span>
+                            </div>
+                            <p>Паста, сливочный соус, пармезан и ароматные специи.</p>
+                            <div class="food-meta">ИТАЛЬЯНСКАЯ КЛАССИКА</div>
+                        </div>
+                    </article>
+
+                    <article class="food-card">
+                        <div class="food-image image-pizza">
+                            <span class="food-tag">ВЫБОР ШЕФА</span>
+                        </div>
+                        <div class="food-info">
+                            <div class="food-title">
+                                <h3>Пицца Маргарита</h3>
+                                <span>650 ₽</span>
+                            </div>
+                            <p>Тонкое тесто, томаты, моцарелла и свежий базилик.</p>
+                            <div class="food-meta">ИЗ ДРОВЯНОЙ ПЕЧИ</div>
+                        </div>
+                    </article>
+
+                    <article class="food-card">
+                        <div class="food-image image-dessert">
+                            <span class="food-tag">НЕЖНЫЙ ДЕСЕРТ</span>
+                        </div>
+                        <div class="food-info">
+                            <div class="food-title">
+                                <h3>Тирамису</h3>
+                                <span>420 ₽</span>
+                            </div>
+                            <p>Нежный сливочный крем, кофе и какао по нашему рецепту.</p>
+                            <div class="food-meta">ДОМАШНИЙ ДЕСЕРТ</div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- МЕНЮ -->
+        <section class="section menu-section" id="menu">
+            <div class="container">
+                <div class="section-heading centered">
+                    <span class="eyebrow">СОБРАНО С ЛЮБОВЬЮ</span>
+                    <h2>Наше <span>меню</span></h2>
+                    <p>Знакомые итальянские рецепты и авторские сочетания вкусов.</p>
+                </div>
+
+                <div class="menu-content">
+                    <div class="menu-category">
+                        <div class="category-heading">
+                            <span class="category-icon">♨</span>
+                            <div>
+                                <h3>Паста и ризотто</h3>
+                                <p>Традиции итальянской кухни</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div><h4>Спагетти Карбонара</h4><p>Паста, сыр, сливочный соус</p></div>
+                            <strong>790 ₽</strong>
+                        </div>
+                        <div class="menu-item">
+                            <div><h4>Пенне Арабьята</h4><p>Томаты, чеснок, перец чили</p></div>
+                            <strong>690 ₽</strong>
+                        </div>
+                        <div class="menu-item">
+                            <div><h4>Ризотто с грибами</h4><p>Рис арборио, грибы, пармезан</p></div>
+                            <strong>850 ₽</strong>
+                        </div>
+                        <div class="menu-item">
+                            <div><h4>Лазанья Болоньезе</h4><p>Мясной соус, тесто, сыр</p></div>
+                            <strong>890 ₽</strong>
+                        </div>
+                    </div>
+
+                    <div class="menu-category">
+                        <div class="category-heading">
+                            <span class="category-icon">✧</span>
+                            <div>
+                                <h3>Пицца</h3>
+                                <p>Тонкое тесто и свежие продукты</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div><h4>Маргарита</h4><p>Томаты, моцарелла, базилик</p></div>
+                            <strong>650 ₽</strong>
+                        </div>
+                        <div class="menu-item">
+                            <div><h4>Четыре сыра</h4><p>Моцарелла, горгонзола, пармезан</p></div>
+                            <strong>850 ₽</strong>
+                        </div>
+                        <div class="menu-item">
+                            <div><h4>Пепперони</h4><p>Томаты, сыр, пикантная колбаса</p></div>
+                            <strong>790 ₽</strong>
+                        </div>
+                        <div class="menu-item">
+                            <div><h4>Прошутто</h4><p>Ветчина, руккола, пармезан</p></div>
+                            <strong>920 ₽</strong>
+                        </div>
+                    </div>
+
+                    <div class="menu-category">
+                        <div class="category-heading">
+                            <span class="category-icon">☕</span>
+                            <div>
+                                <h3>Кофе и напитки</h3>
+                                <p>Маленькие моменты удовольствия</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div><h4>Эспрессо</h4><p>Классический итальянский кофе</p></div>
+                            <strong>220 ₽</strong>
+                        </div>
+                        <div class="menu-item">
+                            <div><h4>Капучино</h4><p>Эспрессо и нежная молочная пена</p></div>
+                            <strong>320 ₽</strong>
+                        </div>
+                        <div class="menu-item">
+                            <div><h4>Латте</h4><p>Мягкий кофейный вкус</p></div>
+                            <strong>350 ₽</strong>
+                        </div>
+                        <div class="menu-item">
+                            <div><h4>Домашний лимонад</h4><p>Лимон, мята, свежие фрукты</p></div>
+                            <strong>390 ₽</strong>
+                        </div>
+                    </div>
+
+                    <div class="menu-category">
+                        <div class="category-heading">
+                            <span class="category-icon">♡</span>
+                            <div>
+                                <h3>Десерты</h3>
+                                <p>Сладкое завершение вечера</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div><h4>Тирамису</h4><p>Кофе, маскарпоне, какао</p></div>
+                            <strong>420 ₽</strong>
+                        </div>
+                        <div class="menu-item">
+                            <div><h4>Панна-котта</h4><p>Сливочный десерт с ягодами</p></div>
+                            <strong>390 ₽</strong>
+                        </div>
+                        <div class="menu-item">
+                            <div><h4>Канноли</h4><p>Хрустящие трубочки с кремом</p></div>
+                            <strong>450 ₽</strong>
+                        </div>
+                        <div class="menu-item">
+                            <div><h4>Шоколадный фондан</h4><p>Тёплый шоколадный десерт</p></div>
+                            <strong>490 ₽</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="menu-disclaimer">
+                    Цены и состав блюд приведены исключительно в демонстрационных целях.
+                </p>
+            </div>
+        </section>
+
+        <!-- О КАФЕ -->
+        <section class="section about-section" id="about">
+            <div class="container about-grid">
+                <div class="about-visual">
+                    <div class="about-photo"></div>
+                    <div class="about-stamp">
+                        <span>LA DOLCE VITA</span>
+                        <strong>VERONA</strong>
+                        <span>PASSIONE E GUSTO</span>
+                    </div>
+                    <div class="about-experience">
+                        <strong>ITALIA</strong>
+                        <span>В каждом моменте</span>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <span class="eyebrow">НАША ФИЛОСОФИЯ</span>
+                    <h2>Больше, чем кафе.<br><span>Часть Италии.</span></h2>
+
+                    <p>
+                        Café Verona — это история о любви к итальянской культуре,
+                        неспешным разговорам и удовольствию от простых вещей.
+                    </p>
+                    <p>
+                        Мы придумали пространство, в котором сочетаются
+                        уют старинных европейских кафе, современная эстетика
+                        и гастрономические традиции Италии.
+                    </p>
+
+                    <div class="about-features">
+                        <div>
+                            <span>01</span>
+                            <strong>Вдохновение Италией</strong>
+                        </div>
+                        <div>
+                            <span>02</span>
+                            <strong>Внимание к деталям</strong>
+                        </div>
+                        <div>
+                            <span>03</span>
+                            <strong>Атмосфера уюта</strong>
+                        </div>
+                    </div>
+
+                    <a href="#contacts" class="btn btn-gold">Будем рады встрече <span>→</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ГАЛЕРЕЯ -->
+        <section class="section gallery-section" id="gallery">
+            <div class="container">
+                <div class="section-heading centered">
+                    <span class="eyebrow">АТМОСФЕРА VERONA</span>
+                    <h2>Моменты <span>Италии</span></h2>
+                    <p>Вкус, эстетика и настроение, которые хочется сохранить.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item gallery-one" aria-label="Итальянская паста"></div>
+                    <div class="gallery-item gallery-two" aria-label="Интерьер кафе"></div>
+                    <div class="gallery-item gallery-three" aria-label="Итальянский кофе"></div>
+                    <div class="gallery-item gallery-four" aria-label="Итальянская пицца"></div>
+                    <div class="gallery-item gallery-five" aria-label="Десерт"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- КОНТАКТЫ -->
+        <section class="section contacts-section" id="contacts">
+            <div class="container">
+                <div class="section-heading centered">
+                    <span class="eyebrow">МЫ ЖДЁМ ВАС</span>
+                    <h2>Давайте <span>встретимся</span></h2>
+                    <p>Приходите за атмосферой, вкусом и хорошим настроением.</p>
+                </div>
+
+                <div class="contacts-grid">
+                    <div class="contacts-info">
+                        <div class="contact-card">
+                            <span class="contact-icon">⌖</span>
+                            <div>
+                                <h3>Наш адрес</h3>
+                                <p>ул. Солнечная, 15<br>г. Верона, демонстрационный адрес</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <span class="contact-icon">◷</span>
+                            <div>
+                                <h3>Время работы</h3>
+                                <p>Пн – Вс: 10:00 – 23:00</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <span class="contact-icon">✆</span>
+                            <div>
+                                <h3>Телефон</h3>
+                                <p>+7 (900) 123-45-67</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <span class="contact-icon">✉</span>
+                            <div>
+                                <h3>Электронная почта</h3>
+                                <p>hello@cafe-verona.example</p>
+                            </div>
+                        </div>
+
+                        <div class="map-placeholder">
+                            <span>✦</span>
+                            <strong>Café Verona</strong>
+                            <p>Демонстрационная локация</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <span class="eyebrow">НАПИШИТЕ НАМ</span>
+                        <h3>Будем на связи</h3>
+                        <p>Оставьте сообщение, и мы с удовольствием ответим.</p>
+
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Ваше имя</label>
+                                <input type="text" id="name" name="name"
+                                       placeholder="Как к вам обращаться?" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Электронная почта</label>
+                                <input type="email" id="email" name="email"
+                                       placeholder="example@mail.ru" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Ваше сообщение</label>
+                                <textarea id="message" name="message" rows="5"
+                                          placeholder="Расскажите, что вас интересует..."
+                                          required></textarea>
+                            </div>
+
+                            <label class="consent">
+                                <input type="checkbox" required>
+                                <span>Я согласен(на) на обработку данных в рамках демонстрации.</span>
+                            </label>
+
+                            <button type="submit" class="btn btn-gold form-submit">
+                                Отправить сообщение <span>→</span>
+                            </button>
+
+                            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                            <p class="form-note">
+                                Демоверсия: форма не отправляет данные на сервер.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ФИНАЛЬНЫЙ БАННЕР -->
+        <section class="final-banner">
+            <div class="container">
+                <span class="eyebrow">BENVENUTI A VERONA</span>
+                <h2>La dolce vita<br><span>начинается здесь.</span></h2>
+                <a href="#menu" class="btn btn-gold">Открыть меню <span>→</span></a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo footer-logo">
+                <span class="logo-icon">✦</span>
+                <span>Café <strong>Verona</strong></span>
+            </a>
+
+            <p>Итальянская атмосфера. Вкус настоящей жизни.</p>
+
+            <div class="footer-links">
+                <a href="#home">Главная</a>
+                <a href="#menu">Меню</a>
+                <a href="#about">О кафе</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 Café Verona. Демонстрационный проект.</span>
+                <a href="#home">Наверх ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
